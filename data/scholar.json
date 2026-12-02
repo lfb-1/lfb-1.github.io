@@ -18,7 +18,7 @@
       "authors": "F Liu, R Saluja, S Kwak, R Wang, R Deng, H Kim, JC Paetzold, ...",
       "venue": "NeurIPS 2026",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:M3NEmzRMIkIC"
     },
     {
@@ -49,6 +49,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:JV2RwH3_ST0C"
     },
     {
+      "scholar_id": "4JMBOYKVnBMC",
+      "title": "Beyond Machine Interpretation: Learning from Expert Over-Reads Improves ECG Diagnosis",
+      "authors": "S Kwak, F Liu, NB Nizam, I Richter, N Uriel, PM Okin, MR Sabuncu",
+      "venue": "MIDL 2026",
+      "year": 2026,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:4JMBOYKVnBMC"
+    },
+    {
       "scholar_id": "bEWYMUwI8FkC",
       "title": "Cardio amyloid-artificial intelligence: advanced multi-modal screening for transthyretin cardiac amyloidosis in severe aortic stenosis patients",
       "authors": "NB Nizam, AN Beecy, JW Groenendyk, F Liu, NI Barrera, C Kelsey, ...",
@@ -67,13 +76,40 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:isC4tDSrTZIC"
     },
     {
-      "scholar_id": "4JMBOYKVnBMC",
-      "title": "Beyond Machine Interpretation: Learning from Expert Over-Reads Improves ECG Diagnosis",
-      "authors": "S Kwak, F Liu, NB Nizam, I Richter, N Uriel, PM Okin, MR Sabuncu",
-      "venue": "MIDL 2026",
+      "scholar_id": "O3NaXMp0MMsC",
+      "title": "PathLang: A Language-Centered Benchmark for Vision-Language Models in Computational Pathology",
+      "authors": "F Cheng, K Gong, S Liu, B Zhao, J Zhu, Z Zhu, L Zhao, F Liu, J Cannon, ...",
+      "venue": "arXiv preprint arXiv:2610.11329",
+      "year": 2026,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:O3NaXMp0MMsC"
+    },
+    {
+      "scholar_id": "hMod-77fHWUC",
+      "title": "ShapKO: Shapley-Adaptive Modality Knockout for Robust Multimodal Learning",
+      "authors": "NB Nizam, F Liu, S Kwak, M Nguyen, R Deng, MR Sabuncu",
+      "venue": "MICCAI 2026",
+      "year": 2026,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:hMod-77fHWUC"
+    },
+    {
+      "scholar_id": "BqipwSGYUEgC",
+      "title": "Benchmarking Active Spot Selection for Cost-Efficient Spatial Transcriptomics",
+      "authors": "Z Zhu, J Zhu, F Liu, T Yao, G Xu, J Cannon, H Yang, Y Huo, MR Sabuncu, ...",
+      "venue": "arXiv preprint arXiv:2609.27208",
       "year": 2026,
       "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:4JMBOYKVnBMC"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:BqipwSGYUEgC"
+    },
+    {
+      "scholar_id": "RGFaLdJalmkC",
+      "title": "Deep Learning With Longitudinal Electrocardiograms Predicts Atrial Fibrillation Better Than a Single Electrocardiogram",
+      "authors": "S Kwak, F Liu, NB Nizam, PM Okin, MR Sabuncu",
+      "venue": "JACC: Advances 5 (12), 103468",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:RGFaLdJalmkC"
     },
     {
       "scholar_id": "YFjsv_pBGBYC",
@@ -85,13 +121,13 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:YFjsv_pBGBYC"
     },
     {
-      "scholar_id": "hMod-77fHWUC",
-      "title": "ShapKO: Shapley-Adaptive Modality Knockout for Robust Multimodal Learning",
-      "authors": "NB Nizam, F Liu, S Kwak, M Nguyen, R Deng, MR Sabuncu",
-      "venue": "MICCAI 2026",
+      "scholar_id": "ns9cj8rnVeAC",
+      "title": "RaFL: An Empirical Study of Random Filter Losses for Image Reconstruction",
+      "authors": "R Wang, F Liu, A Tiulpin, MR Sabuncu, H Kim",
+      "venue": "arXiv preprint arXiv:2611.17707",
       "year": 2026,
       "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:hMod-77fHWUC"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:ns9cj8rnVeAC"
     },
     {
       "scholar_id": "RHpTSmoSYBkC",
@@ -108,7 +144,7 @@
       "authors": "C Wang, F Liu, Y Chen, H Frazer, G Carneiro",
       "venue": "IEEE TMI",
       "year": 2025,
-      "citations": 35,
+      "citations": 44,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:qUcmZB5y_30C"
     },
     {
@@ -117,7 +153,7 @@
       "authors": "C Wang, Y Chen, F Liu, Y Liu, DJ McCarthy, H Frazer, G Carneiro",
       "venue": "IEEE TPAMI",
       "year": 2025,
-      "citations": 19,
+      "citations": 22,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:IWHjjKOFINEC"
     },
     {
@@ -135,7 +171,7 @@
       "authors": "C Wang, F Liu, Y Chen, CF Kwok, M Elliott, C Pena-Solorzano, ...",
       "venue": "IEEE JBHI",
       "year": 2025,
-      "citations": 5,
+      "citations": 6,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:-f6ydRqryjwC"
     },
     {
@@ -144,17 +180,8 @@
       "authors": "R Saluja, A Cihangir, R Deng, JC Paetzold, F Liu, MR Sabuncu",
       "venue": "CVPR 2026",
       "year": 2025,
-      "citations": 2,
+      "citations": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:TQgYirikUcIC"
-    },
-    {
-      "scholar_id": "7PzlFSSx8tAC",
-      "title": "Unraveling instance associations: A closer look for audio-visual segmentation",
-      "authors": "Y Chen, Y Liu, H Wang, F Liu, C Wang, H Frazer, G Carneiro",
-      "venue": "CVPR, 26497-26507",
-      "year": 2024,
-      "citations": 67,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:7PzlFSSx8tAC"
     },
     {
       "scholar_id": "LkGwnXOMwfcC",
@@ -162,8 +189,17 @@
       "authors": "Y Liu, Y Tian, C Wang, Y Chen, F Liu, V Belagiannis, G Carneiro",
       "venue": "IEEE TMI",
       "year": 2024,
-      "citations": 51,
+      "citations": 73,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:LkGwnXOMwfcC"
+    },
+    {
+      "scholar_id": "7PzlFSSx8tAC",
+      "title": "Unraveling instance associations: A closer look for audio-visual segmentation",
+      "authors": "Y Chen, Y Liu, H Wang, F Liu, C Wang, H Frazer, G Carneiro",
+      "venue": "CVPR, 26497-26507",
+      "year": 2024,
+      "citations": 71,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:7PzlFSSx8tAC"
     },
     {
       "scholar_id": "kNdYIx-mwKoC",
@@ -171,7 +207,7 @@
       "authors": "Y Chen, Y Liu, C Wang, M Elliott, CF Kwok, C Pena-Solorzano, Y Tian, ...",
       "venue": "Medical image analysis 96, 103192",
       "year": 2024,
-      "citations": 24,
+      "citations": 26,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:kNdYIx-mwKoC"
     },
     {
@@ -180,7 +216,7 @@
       "authors": "M Nguyen, BK Karaman, H Kim, AQ Wang, F Liu, MR Sabuncu",
       "venue": "TMLR",
       "year": 2024,
-      "citations": 7,
+      "citations": 8,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:QIV2ME_5wuYC"
     },
     {
@@ -189,7 +225,7 @@
       "authors": "H Kim, L Milecki, MC Moghadam, F Liu, M Nguyen, E Qiu, A Thanki, ...",
       "venue": "MICCAI BraTS Challenge 2024 Oral Presentation",
       "year": 2024,
-      "citations": 3,
+      "citations": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:ZeXyd9-uunAC"
     },
     {
@@ -207,7 +243,7 @@
       "authors": "C Wang, Y Liu, Y Chen, F Liu, Y Tian, DJ McCarthy, H Frazer, G Carneiro",
       "venue": "ICCV 2023, arXiv preprint arXiv:2301.04011",
       "year": 2023,
-      "citations": 84,
+      "citations": 89,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:MXK_kJrjxJIC"
     },
     {
@@ -216,7 +252,7 @@
       "authors": "Y Tian*, F Liu*, G Pang, Y Chen, Y Liu, JW Verjans, R Singh, G Carneiro",
       "venue": "Medical Image Analysis 90, 102930",
       "year": 2023,
-      "citations": 81,
+      "citations": 85,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:YOwf2qJgpHMC"
     },
     {
@@ -225,7 +261,7 @@
       "authors": "Y Tian, G Pang, Y Liu, C Wang, Y Chen, F Liu, R Singh, JW Verjans, ...",
       "venue": "MICCAI-MLMI 2023, 11-21",
       "year": 2023,
-      "citations": 70,
+      "citations": 72,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:ufrVoPGSRksC"
     },
     {
@@ -234,7 +270,7 @@
       "authors": "C Wang, Y Chen, F Liu, M Elliott, CF Kwok, C Pena-Solorzano, H Frazer, ...",
       "venue": "IEEE TMI 43 (1), 392-404",
       "year": 2023,
-      "citations": 62,
+      "citations": 66,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:_kc_bZDykSQC"
     },
     {
@@ -252,7 +288,7 @@
       "authors": "Y Tian, G Pang, F Liu, Y Liu, C Wang, Y Chen, JW Verjans, G Carneiro",
       "venue": "MICCAI 2022",
       "year": 2022,
-      "citations": 65,
+      "citations": 67,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:_FxGoFyzp5QC"
     },
     {
@@ -261,7 +297,7 @@
       "authors": "Y Chen, H Wang, C Wang, Y Tian, F Liu, Y Liu, M Elliott, DJ McCarthy, ...",
       "venue": "MICCAI 2022, 3-13",
       "year": 2022,
-      "citations": 45,
+      "citations": 46,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:0EnyYjriUFMC"
     },
     {
@@ -270,7 +306,7 @@
       "authors": "C Wang, Y Chen, Y Liu, Y Tian, F Liu, DJ McCarthy, M Elliott, H Frazer, ...",
       "venue": "MICCAI 2022, 14-24",
       "year": 2022,
-      "citations": 37,
+      "citations": 38,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:hqOjcs7Dif8C"
     },
     {
@@ -279,25 +315,16 @@
       "authors": "Y Chen*, F Liu*, H Wang, C Wang, Y Tian, Y Liu, G Carneiro",
       "venue": "ICCV 2023, arXiv preprint arXiv:2203.01937",
       "year": 2022,
-      "citations": 25,
+      "citations": 28,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:Zph67rFs4hoC"
-    },
-    {
-      "scholar_id": "NMxIlDl6LWMC",
-      "title": "Translation consistent semi-supervised segmentation for 3d medical images",
-      "authors": "Y Liu, Y Tian, C Wang, Y Chen, F Liu, V Belagiannis, G Carneiro",
-      "venue": "arXiv preprint arXiv:2203.14523",
-      "year": 2022,
-      "citations": 11,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:NMxIlDl6LWMC"
     },
     {
       "scholar_id": "YsMSGLbcyi4C",
       "title": "ACPL: Anti-curriculum Pseudo-labelling for Semi-supervised Medical Image Classification",
-      "authors": "F Liu*, Y Tian*, Y Chen, Y Liu, V Belagiannis, G Carneiro",
+      "authors": "F Liu, Y Tian, Y Chen, Y Liu, V Belagiannis, G Carneiro",
       "venue": "CVPR 2022",
       "year": 2021,
-      "citations": 194,
+      "citations": 201,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:YsMSGLbcyi4C"
     },
     {
@@ -306,7 +333,7 @@
       "authors": "F Liu, Y Tian, FR Cordeiro, V Belagiannis, I Reid, G Carneiro",
       "venue": "MICCAI-MLMI 2021",
       "year": 2021,
-      "citations": 61,
+      "citations": 64,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:2osOgNQ5qMEC"
     },
     {
@@ -315,7 +342,7 @@
       "authors": "Y Liu, Y Tian, Y Chen, F Liu, V Belagiannis, G Carneiro",
       "venue": "CVPR 2022",
       "year": 2021,
-      "citations": 495,
+      "citations": 517,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:Y0pCki6q_DkC"
     },
     {
@@ -324,7 +351,7 @@
       "authors": "Y Tian, Y Liu, G Pang, F Liu, Y Chen, G Carneiro",
       "venue": "ECCV-Oral 2022",
       "year": 2021,
-      "citations": 175,
+      "citations": 185,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:Tyk-4Ss8FVUC"
     },
     {
@@ -333,7 +360,7 @@
       "authors": "Y Tian, G Pang, F Liu, Y Chen, SH Shin, JW Verjans, R Singh, G Carneiro",
       "venue": "MICCAI 2021, 128-140",
       "year": 2021,
-      "citations": 115,
+      "citations": 116,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:d1gkVwhDpl0C"
     },
     {
@@ -342,7 +369,7 @@
       "authors": "Y Jonmohamadi, S Ali, F Liu, J Roberts, R Crawford, G Carneiro, ...",
       "venue": "MICCAI 2021",
       "year": 2021,
-      "citations": 15,
+      "citations": 16,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:IjCSPb-OGe4C"
     },
     {
@@ -360,7 +387,7 @@
       "authors": "Y Jonmohamadi, Y Takeda, F Liu, F Sasazawa, G Maicas, R Crawford, ...",
       "venue": "IEEE access 8, 51853-51861",
       "year": 2020,
-      "citations": 48,
+      "citations": 49,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:UeHWp8X0CEIC"
     }
   ]
