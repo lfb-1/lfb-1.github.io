@@ -89,7 +89,7 @@ params:
 
   socialIcons:
     - name: CV
-      url: fbl_cv.pdf?v=83883eec
+      url: fbl_cv.pdf?v=c36c8b7e
     - name: Email
       url: mailto:fl453@cornell.edu
     - name: Google Scholar
