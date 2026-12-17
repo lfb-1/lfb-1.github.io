@@ -105,6 +105,18 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:qjMakFHDy7sC"
     },
     {
+      "id": "rafl-an-empirical-study-of-random-filter-losses-for-image-reconstruction",
+      "title": "RaFL: An Empirical Study of Random Filter Losses for Image Reconstruction",
+      "authors": "Ruibo Wang, Fengbei Liu, Aleksei Tiulpin, Mert R. Sabuncu, Heejong Kim",
+      "venue": "ICLR",
+      "year": "2027",
+      "kind": "publication",
+      "qualifiers": [
+        "Accepted"
+      ],
+      "url": ""
+    },
+    {
       "id": "deep-learning-with-longitudinal-electrocardiograms-predicts-atrial-fibrillation-better-than-a-single-electrocardiogram",
       "title": "Deep Learning With Longitudinal Electrocardiograms Predicts Atrial Fibrillation Better Than a Single Electrocardiogram",
       "authors": "Sunwoo Kwak, Fengbei Liu, Nusrat Binta Nizam, Peter Okin, Mert R. Sabuncu",

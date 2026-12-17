@@ -89,7 +89,7 @@ params:
 
   socialIcons:
     - name: CV
-      url: fbl_cv.pdf?v=7cec8c27
+      url: fbl_cv.pdf?v=83883eec
     - name: Email
       url: mailto:fl453@cornell.edu
     - name: Google Scholar
@@ -101,6 +101,8 @@ params:
 
   # Dates use confirmed announcement months, or the CV publication year only.
   news:
+    - date: "Dec 2026"
+      text: "[RaFL: An Empirical Study of Random Filter Losses for Image Reconstruction](/publications/#rafl-an-empirical-study-of-random-filter-losses-for-image-reconstruction) was accepted to ICLR 2027. [arXiv preprint](https://arxiv.org/abs/2611.17707)"
     - date: "Nov 2026"
       text: "Our paper on [predicting atrial fibrillation from longitudinal ECGs](/publications/#deep-learning-with-longitudinal-electrocardiograms-predicts-atrial-fibrillation-better-than-a-single-electrocardiogram) is published in *JACC: Advances*."
     - date: "Nov 2026"

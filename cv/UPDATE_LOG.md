@@ -4,6 +4,13 @@ This file tracks all updates made to Fengbei Liu's CV.
 
 ---
 
+## 2026-12-17: Add RaFL Acceptance
+
+- Added *RaFL: An Empirical Study of Random Filter Losses for Image Reconstruction* to Co-author Publications with the author-confirmed ICLR 2027 acceptance. Verified the title and author order against the [arXiv record](https://arxiv.org/abs/2611.17707).
+- Announced the acceptance in Recent News, regenerated the Publications page data and Scholar comparison, and rebuilt both CV PDF copies.
+
+---
+
 ## 2026-11-12: Confirm the JACC Publication Year
 
 **Updated By:** Agent
