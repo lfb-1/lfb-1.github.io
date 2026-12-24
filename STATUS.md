@@ -2,12 +2,13 @@
 
 ## Phase: Hugo website and CV maintenance
 ## Priority: MEDIUM
-## Last Updated: 2026-12-17
+## Last Updated: 2026-12-24
 
 ## Current State
 
 - This directory is the `lfb-1/lfb-1.github.io` Git submodule. The author chose a full migration to Pascal Michaillat's **hugo-website**, using its vendored PaperMod theme. The previous unpublished Minimal Light adaptation was discarded.
 - `config.yml`, `content/`, `layouts/`, and `assets/` define the site. The homepage introduction begins “I am a Postdoctoral Researcher …” and retains Recent News, contact icons, and a CV icon; the CV button and text navigation entry were removed. The research description is a separate paragraph: “My research lies at the intersection of computer vision, medical image analysis and deep learning.”
+- The homepage introduction and Recent News share a responsive column capped at 1024 px. Both use the page gutters on small screens. The research description starts a separate paragraph.
 - Publications, News, Experience, and Academic Service have separate pages. `/publications/` includes every CV record, with 39 published or accepted papers and two preprints. It retains author order, equal-contribution markers, and venue qualifiers. RaFL is listed under 2027 following the author's confirmation of its ICLR acceptance. Its title and authors follow the [arXiv record](https://arxiv.org/abs/2611.17707). The 2026 list contains 13 papers, including the JACC paper. The homepage links to the complete list.
 - GitHub Pages is configured through `.github/workflows/hugo.yml`: tests, a pinned **Hugo Extended 0.169.0** build, and artifact deployment. Pull requests validate without deploying. Only Hugo's `public/` output is published.
 - `cv/fbl_cv.pdf` and `static/fbl_cv.pdf` are identical PDFs, rebuilt after adding RaFL. The public `/fbl_cv.pdf` and `/thesis/ElsnerTalk.pdf` addresses are preserved. `scripts/publish_cv.py` copies the compiled CV and updates the SHA-256 cache version in `config.yml`.

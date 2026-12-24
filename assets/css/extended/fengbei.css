@@ -1,11 +1,13 @@
 /* Site-specific additions to the hugo-website / PaperMod theme. */
-.main .profile { flex-direction: column; justify-content: center; align-items: center; }
-.profile .profile_inner { width: 100%; max-width: 640px; }
-.profile-bio { text-align: left; line-height: 1.6; }
+.main-home { --main-width: var(--nav-width); }
+.main .profile { flex-direction: column; justify-content: center; align-items: center; padding-inline: 0; }
+.profile .profile_inner { width: 100%; }
+.profile-bio { text-align: left; line-height: 1.6; text-wrap: pretty; }
 .profile-bio p + p { margin-top: 14px; }
 .profile-bio a { box-shadow: 0 1px 0 var(--secondary); }
 
-.home-news { width: 100%; max-width: 640px; margin: 40px auto 0; text-align: left; font-size: 1rem; }
+.home-news { width: 100%; margin: 40px auto 0; text-align: left; font-size: 1rem; }
+.home-news .news-text { text-wrap: pretty; }
 .home-news h2 { font-size: 1.25rem; margin-bottom: 12px; }
 .home-news-more { margin-top: 12px; font-size: 0.9rem; }
 .home-news-more a { box-shadow: 0 1px 0 var(--secondary); }
