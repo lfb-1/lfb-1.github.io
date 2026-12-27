@@ -33,6 +33,21 @@ body {
     overflow-wrap: anywhere;
 }
 
+/* Center the whole homepage when it fits. Auto margins collapse on short screens. */
+@media screen and (min-width: 541px) {
+    :root:has(.home-news) {
+        display: flex;
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    :root:has(.home-news) body {
+        width: 100%;
+        margin-block: auto;
+        padding-top: 1.5rem;
+    }
+}
+
 .main {
     min-height: 0;
     padding: 0;
