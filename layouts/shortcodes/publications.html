@@ -1,5 +1,4 @@
-{{- $publications := hugo.Data.publications.publications -}}
-{{- $published := where $publications "kind" "publication" -}}
+{{- $published := where hugo.Data.publications.publications "kind" "publication" -}}
 {{- $undated := where $published "year" "" -}}
 {{- with $undated }}
 {{ partial "publication_list.html" . }}
@@ -11,8 +10,4 @@
 {{- range sort (uniq $years) "value" "desc" }}
 <h2 id="year-{{ . }}">{{ . }}</h2>
 {{ partial "publication_list.html" (where $published "year" .) }}
-{{- end }}
-{{- with where $publications "kind" "preprint" }}
-<h2 id="preprints">Preprints</h2>
-{{ partial "publication_list.html" . }}
 {{- end }}

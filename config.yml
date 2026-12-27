@@ -45,8 +45,6 @@ params:
   description: "Fengbei Liu — Postdoctoral Researcher at Cornell Tech, Cornell University. Computer vision and medical image analysis."
   author: Fengbei Liu
   DateFormat: January 2006
-  defaultTheme: light
-  disableThemeToggle: true
   ShowShareButtons: false
   ShowReadingTime: false
   ShowPostNavLinks: false
@@ -62,10 +60,8 @@ params:
   footer:
     text: "Cornell Tech · 2 West Loop Road, New York, NY 10044"
 
-  # Run scripts/publish_cv.py after rebuilding the CV to refresh these links.
   profileMode:
     enabled: true
-    title: Fengbei Liu
     subtitle: |-
       I am a Postdoctoral Researcher at [Cornell Tech](https://tech.cornell.edu/), Cornell University,
       working with [Prof. Mert R. Sabuncu](https://sabuncu.engineering.cornell.edu/).
@@ -75,23 +71,14 @@ params:
       [Prof. Mark Jenkinson](https://www.ndcn.ox.ac.uk/team/mark-jenkinson).
 
       My research lies at the intersection of computer vision, medical image analysis and deep learning.
-    buttons:
-      - name: Publications
-        url: publications/
-      - name: News
-        url: news/
-      - name: Experience
-        url: experience/
-      - name: Service
-        url: service/
     # Shown below the profile; /news/ renders the complete configured list.
     recentNewsCount: 6
+    # scripts/publish_cv.py refreshes the version in this link.
+    cvURL: fbl_cv.pdf?v=c36c8b7e
+    email: "fl453 at cornell dot edu"
 
+  # PaperMod also publishes these URLs as structured profile links.
   socialIcons:
-    - name: CV
-      url: fbl_cv.pdf?v=c36c8b7e
-    - name: Email
-      url: mailto:fl453@cornell.edu
     - name: Google Scholar
       url: https://scholar.google.com/citations?user=oY_qRxMAAAAJ&hl=en
     - name: GitHub
@@ -126,7 +113,7 @@ params:
     - date: "2025"
       text: "Three papers on interpretable prototype learning published in *IEEE TPAMI*, *IEEE TMI*, and *IEEE JBHI*."
     - date: "2025"
-      text: "Our preprint [Agentic Large-Language-Model Systems in Medicine: A Systematic Review and Taxonomy](/publications/#agentic-large-language-model-systems-in-medicine-a-systematic-review-and-taxonomy) is available on TechRxiv."
+      text: "Our preprint [Agentic Large-Language-Model Systems in Medicine: A Systematic Review and Taxonomy](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oY_qRxMAAAAJ&pagesize=100&citation_for_view=oY_qRxMAAAAJ:hFOr9nPyWt4C) is available on TechRxiv."
     - date: "2024"
       text: "Four papers at CVPR, the MICCAI BraTS Challenge, *IEEE TMI*, and *Medical Image Analysis*. Our [BraTS work](/publications/#effective-segmentation-of-post-treatment-gliomas-using-simple-approaches-artificial-sequence-generation-and-ensemble-models) received an oral presentation."
     - date: "2023"
@@ -146,9 +133,6 @@ params:
     favicon16x16: favicon-16x16.png
     favicon32x32: favicon-32x32.png
     apple_touch_icon: apple-touch-icon.png
-
-  label:
-    text: Fengbei Liu
 
 markup:
   goldmark:
