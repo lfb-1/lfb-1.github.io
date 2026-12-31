@@ -64,17 +64,17 @@ params:
     enabled: true
     subtitle: |-
       I am a Postdoctoral Researcher at [Cornell Tech](https://tech.cornell.edu/), Cornell University,
-      working with [Prof. Mert R. Sabuncu](https://sabuncu.engineering.cornell.edu/).
+      working with [Prof.&nbsp;Mert&nbsp;R.&nbsp;Sabuncu](https://sabuncu.engineering.cornell.edu/).
       I obtained my Ph.D. from the [Australian Institute for Machine Learning](https://www.adelaide.edu.au/aiml/)
       at the University of Adelaide, advised by
-      [Prof. Gustavo Carneiro](https://www.surrey.ac.uk/people/gustavo-carneiro) and
-      [Prof. Mark Jenkinson](https://www.ndcn.ox.ac.uk/team/mark-jenkinson).
+      [Prof.&nbsp;Gustavo&nbsp;Carneiro](https://www.surrey.ac.uk/people/gustavo-carneiro) and
+      [Prof.&nbsp;Mark&nbsp;Jenkinson](https://www.ndcn.ox.ac.uk/team/mark-jenkinson).
 
       My research lies at the intersection of computer vision, medical image analysis and deep learning.
     # Shown below the profile; /news/ renders the complete configured list.
     recentNewsCount: 6
     # scripts/publish_cv.py refreshes the version in this link.
-    cvURL: fbl_cv.pdf?v=c36c8b7e
+    cvURL: fbl_cv.pdf?v=f352c78d
     email: "fl453 at cornell dot edu"
 
   # PaperMod also publishes these URLs as structured profile links.

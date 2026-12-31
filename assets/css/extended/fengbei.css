@@ -1,7 +1,7 @@
-/* A single reading column. Keep the bio slightly narrower than the news. */
+/* A single reading column across the homepage and subpages. */
 :root {
     color-scheme: light;
-    --main-width: 800px;
+    --main-width: 940px;
     --gap: 20px;
     --theme: #e8e8e8;
     --primary: #222;
@@ -88,7 +88,6 @@ a:focus-visible, .email-trigger:focus-visible, .theme-switch:has(:focus-visible)
 }
 
 .profile-bio {
-    max-width: 720px;
     text-wrap: pretty;
 }
 
